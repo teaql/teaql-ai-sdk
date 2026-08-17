@@ -1,0 +1,73 @@
+{
+  "name": "@teaql/ai-sdk",
+  "version": "0.1.0",
+  "description": "Generated, typed, auditable business tools for Vercel AI SDK agents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit && eslint .",
+    "example": "tsx examples/school-agent/demo.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build && npm test"
+  },
+  "keywords": [
+    "teaql",
+    "vercel-ai-sdk",
+    "ai-sdk",
+    "agent",
+    "tools",
+    "typed-tools",
+    "database",
+    "audit"
+  ],
+  "author": "TeaQL",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/teaql/teaql-ai-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/teaql/teaql-ai-sdk/issues"
+  },
+  "homepage": "https://teaql.io",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@teaql/teaql": ">=0.1.7 <1",
+    "ai": ">=7 <8",
+    "zod": ">=3.25.76 <5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@teaql/teaql": "^0.1.7",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^24.0.0",
+    "ai": "^7.0.66",
+    "better-sqlite3": "^11.10.0",
+    "eslint": "^9.39.0",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^3.2.0",
+    "zod": "^4.4.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
