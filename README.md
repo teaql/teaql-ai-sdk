@@ -6,6 +6,8 @@ Generated, typed, auditable business tools for AI SDK agents—without exposing 
 
 `@teaql/ai-sdk` converts an explicit allowlist of TeaQL business capabilities into native [Vercel AI SDK](https://ai-sdk.dev/) tools. The model receives business operations and their schemas. A trusted TeaQL `UserContext`, database resources, authorization state, and internal errors remain on the server.
 
+Published package: [@teaql/ai-sdk on npm](https://www.npmjs.com/package/@teaql/ai-sdk)
+
 ## Why
 
 | Raw SQL agent | TeaQL agent tools |
