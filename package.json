@@ -1,6 +1,6 @@
 {
   "name": "@teaql/ai-sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Generated, typed, auditable business tools for Vercel AI SDK agents",
   "type": "module",
   "main": "./dist/index.js",
@@ -49,17 +49,17 @@
     "node": ">=22"
   },
   "peerDependencies": {
-    "@teaql/teaql": ">=0.1.7 <1",
+    "@teaql/teaql": ">=0.1.10 <1",
     "ai": ">=7 <8",
     "zod": ">=3.25.76 <5"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.0",
-    "@teaql/teaql": "^0.1.7",
+    "@teaql/teaql": "^0.1.10",
     "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^24.0.0",
     "ai": "^7.0.66",
-    "better-sqlite3": "^11.10.0",
+    "better-sqlite3": "^12.10.0",
     "eslint": "^9.39.0",
     "tsx": "^4.23.12",
     "typescript": "^5.9.0",
